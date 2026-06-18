@@ -13,12 +13,12 @@ Middlesex University Dubai (2024).
 ---
 
 ## Team Members
-| Name | Student ID |
-|------|-----------|
-| Samia Sabrina Nabi | M00999399 |
-| Abeer Hamid | M00999394 |
-| Anuja Shukla | M01005967 |
-| Hajara Sadiq Ali | M00999034 |
+| Name |
+|------|
+| Samia Sabrina Nabi |
+| Abeer Hamid |
+| Anuja Shukla |
+| Hajara Sadiq Ali|
 
 ---
 
@@ -105,9 +105,10 @@ AVG(IF [Year] >= 1980 AND [Year] <= 1984 THEN [Blood Pressure] END) - 1
 
 | File | Description |
 |------|-------------|
-| report/FINAL_REPORT.pdf | Full written analysis report |
-| presentation/CourseWork1_v6.pptx | Presentation slides |
-| images/ | Dashboard screenshots |
+| data/global_health_trends_dataset.xlsx| Dataset |
+| tableau/global_health_trends_dashboard.twbx| tableau file |
+| presentation/global_health_trends_dataset.pptx | Presentation slides |
+| images/ | screenshots |
 
 ---
 
